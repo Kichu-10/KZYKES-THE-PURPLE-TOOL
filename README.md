@@ -2,6 +2,7 @@ You are building a dual-purpose security toolkit called **(KZYKES) — The Purpl
 Day 3 of Not coding 
 It will be time taking but i will surely resume the project
 and publish thiss...
+Now day 4
 # DELIVERABLE STRUCTURE
 
 Produce a complete, runnable repository with this exact layout:
