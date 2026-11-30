@@ -5,6 +5,7 @@ and publish thiss...
 Now day 4
 now day 5
 now day 6
+i think more 4,5 days will be remain like this without coding 
 # DELIVERABLE STRUCTURE
 
 Produce a complete, runnable repository with this exact layout:
